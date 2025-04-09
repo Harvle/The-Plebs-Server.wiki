@@ -8,10 +8,10 @@ This page will guide you through the process of installing Fabric, which is the 
 ![image](https://github.com/user-attachments/assets/9e8bfabf-bcb7-4993-aa4b-933a1ef50f59)
 
 4. Double-click to open it.
-5. Make sure you're on the `Client` tab, select 1.21.4. Leave everything else default.
+5. Make sure you're on the `Client` tab, select `1.21.4` in the Minecraft Version, and `0.16.12` for Fabric Loader version. Leave everything else default.
 6. Tick "Create profile" and click Install.
 
-![image](https://github.com/user-attachments/assets/8234f7be-bacf-411b-9240-8122f558deb2)
+![image](https://github.com/user-attachments/assets/804b2799-4826-4990-8c5e-4c468609119f)
 
 ## Mods
 1. Open your mods folder. This is usually located at `C:/Windows/Users/<your user>/AppData/Roaming/.Minecraft`. If it isn't, locate wherever you usually put mods.
@@ -25,14 +25,14 @@ This page will guide you through the process of installing Fabric, which is the 
 As this server has quite a few mods, it's recommended to increase your Minecraft version's RAM for best performance. To do this:
 
 1. Open the launcher.
-2. Select Java Edition
+2. Select Java Edition.
 3. Along the top, click `Installations`.
 4. Find the new installation that's just been created in this process.
 5. Hover over it, click on the `...` on the right, and select `Edit`.
 
 ![image](https://github.com/user-attachments/assets/adf1d310-38a0-405e-a5a0-7bd50f955bed)
 
-6. At the bottom, click on `More Options`
+6. At the bottom, click on `More Options`.
 7. Under JVM Arguments, change `-Xmx2G` to a higher value, where `2` is the amount of RAM in GBs you'll be allocating to Minecraft. **Note: Make sure to not allocate all of your RAM, recommendation is give it 3/4 at most, less if you can manage.**
 
 ![image](https://github.com/user-attachments/assets/a3e915f8-b7bc-44fc-a9c7-405411f57115)
