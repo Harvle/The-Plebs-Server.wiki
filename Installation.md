@@ -1,0 +1,22 @@
+This page will guide you through the process of installing Fabric, which is the mod loader required for the server.
+
+## Fabric Loader
+1. **Make sure all instances of Minecraft and Minecraft Launchers are closed.**
+2. Go to https://fabricmc.net/use/installer/.
+3. Download the installer (either the EXE or Universal JAR, doesn't matter).
+
+![image](https://github.com/user-attachments/assets/9e8bfabf-bcb7-4993-aa4b-933a1ef50f59)
+
+4. Double-click to open it.
+5. Make sure you're on the `Client` tab, select 1.21.4. Leave everything else default.
+6. Tick "Create profile" and click Install.
+
+![image](https://github.com/user-attachments/assets/8234f7be-bacf-411b-9240-8122f558deb2)
+
+## Mods
+1. Open your mods folder. This is usually located at `C:/Windows/Users/<your user>/AppData/Roaming/.Minecraft`. If it isn't, locate wherever you usually put mods.
+2. If there's already folders called `config` or `mods`, delete all the items inside of them, but not the folder itself.
+3. Download the Modpack from https://minecraft.harvle.co/the-plebs/modpack.zip.
+4. Unzip the download and place all of the files into the `mods` folder.
+
+![image](https://github.com/user-attachments/assets/53d5a331-b3d7-4865-9aa3-db9200d25d7f)
