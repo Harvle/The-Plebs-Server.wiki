@@ -29,5 +29,10 @@ As this server has quite a few mods, it's recommended to increase your Minecraft
 3. Along the top, click `Installations`.
 4. Find the new installation that's just been created in this process.
 5. Hover over it, click on the `...` on the right, and select `Edit`.
+
+![image](https://github.com/user-attachments/assets/adf1d310-38a0-405e-a5a0-7bd50f955bed)
+
 6. At the bottom, click on `More Options`
 7. Under JVM Arguments, change `-Xmx2G` to a higher value, where `2` is the amount of RAM in GBs you'll be allocating to Minecraft. **Note: Make sure to not allocate al of your RAM, recommendation is give it 3/4 at most, less if you can manage.**
+
+![image](https://github.com/user-attachments/assets/a3e915f8-b7bc-44fc-a9c7-405411f57115)
