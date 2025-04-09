@@ -20,3 +20,14 @@ This page will guide you through the process of installing Fabric, which is the 
 4. Unzip the download and place all of the files into the `mods` folder.
 
 ![image](https://github.com/user-attachments/assets/53d5a331-b3d7-4865-9aa3-db9200d25d7f)
+
+## Adding RAM to Minecraft
+As this server has quite a few mods, it's recommended to increase your Minecraft version's RAM for best performance. To do this:
+
+1. Open the launcher.
+2. Select Java Edition
+3. Along the top, click `Installations`.
+4. Find the new installation that's just been created in this process.
+5. Hover over it, click on the `...` on the right, and select `Edit`.
+6. At the bottom, click on `More Options`
+7. Under JVM Arguments, change `-Xmx2G` to a higher value, where `2` is the amount of RAM in GBs you'll be allocating to Minecraft. **Note: Make sure to not allocate al of your RAM, recommendation is give it 3/4 at most, less if you can manage.**
