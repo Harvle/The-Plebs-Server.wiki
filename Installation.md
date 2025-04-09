@@ -33,6 +33,6 @@ As this server has quite a few mods, it's recommended to increase your Minecraft
 ![image](https://github.com/user-attachments/assets/adf1d310-38a0-405e-a5a0-7bd50f955bed)
 
 6. At the bottom, click on `More Options`.
-7. Under JVM Arguments, change `-Xmx2G` to a higher value, where `2` is the amount of RAM in GBs you'll be allocating to Minecraft. **Note: Make sure to not allocate all of your RAM, recommendation is give it 3/4 at most, less if you can manage.**
+7. Under JVM Arguments, change `-Xmx2G` to a higher value, where `2` is the amount of RAM in GBs you'll be allocating to Minecraft. **Note: Make sure to not allocate all of your RAM. You will likely need around 6GB to run properly due to the amount of mods. If you have spare RAM, give it more. The example image shows 32GB, I have 128GB so I can spare that.**
 
 ![image](https://github.com/user-attachments/assets/a3e915f8-b7bc-44fc-a9c7-405411f57115)
