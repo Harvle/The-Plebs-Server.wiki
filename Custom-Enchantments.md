@@ -2,41 +2,244 @@ This server has custom enchantments which offer extra features to the game.
 
 # Enchantments
 ### Breeze Burst
-* **Description:** Makes shot arrows spawn a wind charge upon impact with a block. Useful as a renewable alternative to wind charges.  
-* **Max. Level:** 1  
-* **Supported Items:**
+> Makes shot arrows spawn a wind charge upon impact with a block. Useful as a renewable alternative to wind charges.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** No
+- **Supported Items:**
   - Bow
-* **Tradeable:** Yes  
-* **Treasure Locations:**
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
   - Trial Chamber - Normal Vault
 ### Crab's Touch
-* **Description:** Increases your block interaction reach, allowing you to break blocks from up to 7.5 blocks away with level 3. You can also put a tool enchanted with crab's touch in your offhand to place blocks from far away.  
-* **Max. Level:** 3  
-* **Supported Items:**
+> Increases your block interaction reach, allowing you to break blocks from up to 7.5 blocks away with level 3. You can also put a tool enchanted with crab's touch in your offhand to place blocks from far away.
+- **Max. Level:** 3
+- **Found in Enchantment Table:** No
+- **Supported Items:**
   - Tools
   - Shears
-* **Tradeable:** Yes  
-* **Treasure Locations:**
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
   - Shipwreck
   - Buried Treasure
   - Ocean Ruins
   - Trail Ruins
+### Gluttony
+> Puts mined blocks directly into your inventory instead of dropping them as items. Level 2 works with crabs touch's extended range and level 3 also collects xp.
+- **Max. Level:** 3
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Tools
+  - Sowrds
+  - Shears
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:** None
+### Graviole
+> Puts mined blocks directly into your inventory instead of dropping them as items. Level 2 works with crabs touch's extended range and level 3 also collects xp.
+- **Max. Level:** 3
+- **Found in Enchantment Table:** No
+- **Supported Items:**
+  - Elytra
+- **Incompatible With:** Nothing
+- **Tradable:** No
+- **Treasure Locations:**
+  - End City - Loot Chests
+### Ice Aspect
+> Has 10% chance with level 1 and 20% chance with level 2 to freeze enemies for 3 seconds, making them immobile. Players are still able to move their camera and fight back while frozen.
+- **Max. Level:** 2
+- **Found in Enchantment Table:** No
+- **Supported Items:**
+  - Sword
+- **Incompatible With:**
+  - Fire Aspect
+  -  [[Web Snare|Custom-Enchantments#Web-Snare]]
+- **Tradable:** No
+- **Treasure Locations:**
+  - Ancient City - Ice Box Loot Chest (Guaranteed)
+  - Trial Chamber - Normal Vault
+### Kinetic Protection
+> Protects you from elytra's kinetic damage.
+- **Max. Level:** 4
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Helmet
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Luminousity
+> Makes you emit a light level of 5 with level 1, 10 with level 2, and 15 with level 3.
+- **Max. Level:** 4
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Chestplate
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Outreach
+> Increases your attack reach to 4 blocks with level 2.
+- **Max. Level:** 2
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Sword
+- **Incompatible With:**
+  - [[Swift Strike|Custom-Enchantments#Swift-Strike]]
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Precision
+> Reduces curve from projectile trajectory, increasing accuracy. Higher level increases range of effectiveness.
+- **Max. Level:** 2
+- **Found in Enchantment Table:** Yes (Only for Crossbow)
+- **Supported Items:**
+  - Bow
+  - Crossbow
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Pyrolysis
+> Auto smelts mined blocks.
+- **Max. Level:** 
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Pickaxe
+  - Axe
+  - Shovel
+- **Incompatible With:**
+  - Silk Touch
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Retrieval
+> Arrows shot at you have a chance to go into your inventory, effectively letting you steal it. Potion effects from tipped arrows are used up and lost when stolen. Higher level has more chance for arrow to be retrieved with an 80% chance at level 4.
+- **Max. Level:** 4
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Chestplate
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Scorch Walker
+> Lava counterpart of frost walker, creates magma blocks for you to walk on lava. Also protects you from magma and powder snow damage.
+- **Max. Level:** 2
+- **Found in Enchantment Table:** No
+- **Supported Items:**
+  - Boots
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Skyguard
+> Basically the protection enchantment, but for elytras.
+- **Max. Level:** 4
+- **Found in Enchantment Table:** No
+- **Supported Items:**
+  - Elytra
+- **Incompatible With:** Nothing
+- **Tradable:** No
+- **Treasure Locations:**
+  - End City - Loot Chest
+### Stride
+> Allows you to step up full blocks without jumping as if they were stairs.
+- **Max. Level:** 3
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Leggings
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Swift Strike
+> Decreases attack cooldown.
+- **Max. Level:** 5
+- **Found in Enchantment Table:** Yes (Only for Sword)
+- **Supported Items:**
+  - Sword
+  - Axe
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Toxic
+> Makes arrows inflict poison on victim for 11 seconds. Undead mobs are immune to this enchantment.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes (Only for Crossbow)
+- **Supported Items:**
+  - Bow
+  - Crossbow
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Vitality
+> Increases your max health to 13 hearts with level 3.
+- **Max. Level:** 3
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Chestplate
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Websnare
+> There's a chance a cobweb spawns under the victim, trapping them in it.
+- **Max. Level:** 2
+- **Found in Enchantment Table:** No
+- **Supported Items:**
+  - Sword
+- **Incompatible With:**
+   - Fire Aspect
+   - [[Ice Aspect|Custom-Enchantments#Ice-Aspect]]
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
 
 # Curses
 ### Curse of Breaking
-* **Description:** Items break 4x faster when they are cursed with this.  
-* **Max. Level:** 1  
-* **Supported Items:** All Enchantable
-* **Tradeable:** Yes  
-* **Treasure Locations:**
+> Items break 4x faster when they are cursed with this.
+- **Max. Level:** 1
+- **Supported Items:**
+  - All Enchantable
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Curse of Clumsiness
+> When items enchanted with this curse are used to attack or mine, they have a chance to drop on the ground.
+- **Max. Level:** 1
+- **Supported Items:**
+  - Tools
+  - Weapons
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Curse of Displacement
+> Makes enemies teleport away sometimes. The algorithm will try to teleport them behind you.
+- **Max. Level:** 1
+- **Supported Items:**
+  - Weapons
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
+### Curse of Double Edge
+> Weapons enchanted with this curse have a 40% chance to deal damage to you when used.
+- **Max. Level:** 1
+- **Supported Items:**
+  - Weapons
+- **Tradable:** Yes
+- **Treasure Locations:**
   - Random Loot
 
 # Modified Vanilla Enchantments
 ### Power
-**Change:** Now works on crossbows.
+> Now works on crossbows.
 
 ### Sharpness
-**Change:** Now works on Tridents.
+> Now works on Tridents.
 
 ### Silk Touch
-**Change:** Now works on swords (for collecting cobwebs).
+> Now works on swords (for collecting cobwebs).
