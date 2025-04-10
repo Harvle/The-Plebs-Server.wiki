@@ -328,14 +328,14 @@ This server has custom enchantments which offer extra features to the game.
 ### Infinity
 > Can now be stacked with Mending on a Bow.
 
+### Mending
+> Can now be stacked with Infinity on a Bow.
+
 ### Projectile Protection
 > Can now be stacked with Blast Protection, Fire Protection & Protection.
 
 ### Protection
 > Can now be stacked with Blast Protection, Fire Protection & Projectile Protection.
-
-### Mending
-> Can now be stacked with Infinity on a Bow.
 
 ### Power
 > Now works on crossbows.

@@ -43,6 +43,12 @@
 <details>
   <summary><b>[[Modified Vanilla Enchantments|Custom-Enchantments#Modified-Vanilla-Enchantments]]</b></summary>
 
+   - [[Blast Protection|Custom-Enchantments#Blast-Protection]]  
+   - [[Fire Protection|Custom-Enchantments#Fire-Protection]]  
+   - [[Infinity|Custom-Enchantments#Infinity]]  
+   - [[Mending|Custom-Enchantments#Mending]]  
+   - [[Projectile Protection|Custom-Enchantments#Projectile-Protection]]  
+   - [[Protection|Custom-Enchantments#Protection]]  
    - [[Power|Custom-Enchantments#Power]]  
    - [[Sharpness|Custom-Enchantments#Sharpness]]  
    - [[Silk Touch|Custom-Enchantments#Silk-Touch]]  
