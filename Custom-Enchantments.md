@@ -11,6 +11,90 @@ This server has custom enchantments which offer extra features to the game.
 - **Tradable:** Yes
 - **Treasure Locations:**
   - Trial Chamber - Normal Vault
+### Chopper
+> Allows the use of the Tree Falling mod. The whole tree will be chopped at once.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Axe
+- **Incompatible With:**
+  - Chopper (fall all block)
+  - Chopper (fall block)
+  - Chopper (fall item)
+  - Chopper (instantaneous)
+  - Chopper (shift down)
+- **Tradable:** Yes
+- **Treasure Locations:** None
+### Chopper (fall all block)
+> Allows the use of the Tree Falling mod. Same as [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]] but logs will fall on the ground and not all will be broken.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Axe
+- **Incompatible With:**
+  - Chopper
+  - Chopper (fall block)
+  - Chopper (fall item)
+  - Chopper (instantaneous)
+  - Chopper (shift down)
+- **Tradable:** Yes
+- **Treasure Locations:** None
+### Chopper (fall block)
+> Allows the use of the Tree Falling mod. Same as [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]], but blocks will fall on the ground and not all will be broken> Leaves will drop as items.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Axe
+- **Incompatible With:**
+  - Chopper
+  - Chopper (fall all block)
+  - Chopper (fall item)
+  - Chopper (instantaneous)
+  - Chopper (shift down)
+- **Tradable:** Yes
+- **Treasure Locations:** None
+### Chopper (fall item)
+> Allows the use of the Tree Falling mod. Same as [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]], but blocks will look like they're falling on the ground.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Axe
+- **Incompatible With:**
+  - Chopper
+  - Chopper (fall all block)
+  - Chopper (fall block)
+  - Chopper (instantaneous)
+  - Chopper (shift down)
+- **Tradable:** Yes
+- **Treasure Locations:** None
+### Chopper (instantaneous)
+> Allows the use of the Tree Falling mod. The whole tree will be chopped at once.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Axe
+- **Incompatible With:**
+  - Chopper
+  - Chopper (fall all block)
+  - Chopper (fall block)
+  - Chopper (fall item)
+  - Chopper (shift down)
+- **Tradable:** Yes
+- **Treasure Locations:** None
+### Chopper (shift down)
+> Allows the use of the Tree Falling mod. The furthest log will be broken. This allows you to still cut the tree one by one, but you don’t have to climb to get all the logs; just aim at one spot and cut it multiple times.
+- **Max. Level:** 1
+- **Found in Enchantment Table:** Yes
+- **Supported Items:**
+  - Axe
+- **Incompatible With:**
+  - Chopper
+  - Chopper (fall all block)
+  - Chopper (fall block)
+  - Chopper (fall item)
+  - Chopper (instantaneous)
+- **Tradable:** Yes
+- **Treasure Locations:** None
 ### Crab's Touch
 > Increases your block interaction reach, allowing you to break blocks from up to 7.5 blocks away with level 3. You can also put a tool enchanted with crab's touch in your offhand to place blocks from far away.
 - **Max. Level:** 3
