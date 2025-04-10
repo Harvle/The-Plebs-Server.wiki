@@ -235,6 +235,24 @@ This server has custom enchantments which offer extra features to the game.
   - Random Loot
 
 # Modified Vanilla Enchantments
+### Blast Protection
+> Can now be stacked with Fire Protection, Projectile Protection & Protection.
+
+### Fire Protection
+> Can now be stacked with Blast Protection, Projectile Protection & Protection.
+
+### Infinity
+> Can now be stacked with Mending on a Bow.
+
+### Projectile Protection
+> Can now be stacked with Blast Protection, Fire Protection & Protection.
+
+### Protection
+> Can now be stacked with Blast Protection, Fire Protection & Projectile Protection.
+
+### Mending
+> Can now be stacked with Infinity on a Bow.
+
 ### Power
 > Now works on crossbows.
 
