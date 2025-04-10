@@ -31,7 +31,7 @@ This server has custom enchantments which offer extra features to the game.
 - **Found in Enchantment Table:** Yes
 - **Supported Items:**
   - Tools
-  - Sowrds
+  - Swords
   - Shears
 - **Incompatible With:** Nothing
 - **Tradable:** Yes
