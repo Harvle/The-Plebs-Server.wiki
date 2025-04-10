@@ -8,6 +8,12 @@
   <summary><b>[[Enchantments|Custom-Enchantments#Enchantments]]</b></summary>
 
    - [[Breeze Burst|Custom-Enchantments#Breeze-Burst]]  
+   - [[Chopper|Custom-Enchantments#Chopper]]  
+   - [[Chopper (fall all block)|Custom-Enchantments#Chopper-fall-all-block]]  
+   - [[Chopper (fall block)|Custom-Enchantments#Chopper-fall-block]]  
+   - [[Chopper (fall item)|Custom-Enchantments#Chopper-fall-item]]  
+   - [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]]  
+   - [[Chopper (shift down)|Custom-Enchantments#Chopper-shift-down]]  
    - [[Crab's Touch|Custom-Enchantments#Crabs-Touch]]  
    - [[Gluttony|Custom-Enchantments#Gluttony]]  
    - [[Graviole|Custom-Enchantments#Graviole]]  

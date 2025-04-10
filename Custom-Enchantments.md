@@ -18,11 +18,11 @@ This server has custom enchantments which offer extra features to the game.
 - **Supported Items:**
   - Axe
 - **Incompatible With:**
-  - Chopper (fall all block)
-  - Chopper (fall block)
-  - Chopper (fall item)
-  - Chopper (instantaneous)
-  - Chopper (shift down)
+  - [[Chopper (fall all block)|Custom-Enchantments#Chopper-fall-all-block]]
+  - [[Chopper (fall block)|Custom-Enchantments#Chopper-fall-block]]
+  - [[Chopper (fall item)|Custom-Enchantments#Chopper-fall-item]]
+  - [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]]
+  - [[Chopper (shift down)|Custom-Enchantments#Chopper-shift-down]]
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Chopper (fall all block)
@@ -32,11 +32,11 @@ This server has custom enchantments which offer extra features to the game.
 - **Supported Items:**
   - Axe
 - **Incompatible With:**
-  - Chopper
-  - Chopper (fall block)
-  - Chopper (fall item)
-  - Chopper (instantaneous)
-  - Chopper (shift down)
+  - [[Chopper|Custom-Enchantments#Chopper]]
+  - [[Chopper (fall block)|Custom-Enchantments#Chopper-fall-block]]
+  - [[Chopper (fall item)|Custom-Enchantments#Chopper-fall-item]]
+  - [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]]
+  - [[Chopper (shift down)|Custom-Enchantments#Chopper-shift-down]]
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Chopper (fall block)
@@ -46,11 +46,11 @@ This server has custom enchantments which offer extra features to the game.
 - **Supported Items:**
   - Axe
 - **Incompatible With:**
-  - Chopper
-  - Chopper (fall all block)
-  - Chopper (fall item)
-  - Chopper (instantaneous)
-  - Chopper (shift down)
+  - [[Chopper|Custom-Enchantments#Chopper]]
+  - [[Chopper (fall all block)|Custom-Enchantments#Chopper-fall-all-block]]
+  - [[Chopper (fall item)|Custom-Enchantments#Chopper-fall-item]]
+  - [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]]
+  - [[Chopper (shift down)|Custom-Enchantments#Chopper-shift-down]]
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Chopper (fall item)
@@ -60,11 +60,11 @@ This server has custom enchantments which offer extra features to the game.
 - **Supported Items:**
   - Axe
 - **Incompatible With:**
-  - Chopper
-  - Chopper (fall all block)
-  - Chopper (fall block)
-  - Chopper (instantaneous)
-  - Chopper (shift down)
+  - [[Chopper|Custom-Enchantments#Chopper]]
+  - [[Chopper (fall all block)|Custom-Enchantments#Chopper-fall-all-block]]
+  - [[Chopper (fall block)|Custom-Enchantments#Chopper-fall-block]]
+  - [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]]
+  - [[Chopper (shift down)|Custom-Enchantments#Chopper-shift-down]]
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Chopper (instantaneous)
@@ -74,11 +74,11 @@ This server has custom enchantments which offer extra features to the game.
 - **Supported Items:**
   - Axe
 - **Incompatible With:**
-  - Chopper
-  - Chopper (fall all block)
-  - Chopper (fall block)
-  - Chopper (fall item)
-  - Chopper (shift down)
+  - [[Chopper|Custom-Enchantments#Chopper]]
+  - [[Chopper (fall all block)|Custom-Enchantments#Chopper-fall-all-block]]
+  - [[Chopper (fall block)|Custom-Enchantments#Chopper-fall-block]]
+  - [[Chopper (fall item)|Custom-Enchantments#Chopper-fall-item]]
+  - [[Chopper (shift down)|Custom-Enchantments#Chopper-shift-down]]
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Chopper (shift down)
@@ -88,11 +88,11 @@ This server has custom enchantments which offer extra features to the game.
 - **Supported Items:**
   - Axe
 - **Incompatible With:**
-  - Chopper
-  - Chopper (fall all block)
-  - Chopper (fall block)
-  - Chopper (fall item)
-  - Chopper (instantaneous)
+  - [[Chopper|Custom-Enchantments#Chopper]]
+  - [[Chopper (fall all block)|Custom-Enchantments#Chopper-fall-all-block]]
+  - [[Chopper (fall block)|Custom-Enchantments#Chopper-fall-block]]
+  - [[Chopper (fall item)|Custom-Enchantments#Chopper-fall-item]]
+  - [[Chopper (instantaneous)|Custom-Enchantments#Chopper-instantaneous]]
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Crab's Touch
