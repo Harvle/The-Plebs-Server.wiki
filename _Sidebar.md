@@ -4,8 +4,8 @@
 - [[Adding RAM to Minecraft|Installation#Adding-RAM-to-Minecraft]]  
 
 ### [[Enchantments|Custom-Enchantments]]
-<details>
-  <summary><b>[[Enchantments|Custom-Enchantments#Enchantments]]</b></summary>
+- <details>
+    <summary><b>[[Enchantments|Custom-Enchantments#Enchantments]]</b></summary>
 
    - [[Breeze Burst|Custom-Enchantments#Breeze-Burst]]  
    - [[Crab's Touch|Custom-Enchantments#Crabs-Touch]]  
@@ -25,17 +25,17 @@
    - [[Toxic|Custom-Enchantments#Toxic]]  
    - [[Vitality|Custom-Enchantments#Vitality]]  
    - [[Websnare|Custom-Enchantments#Websnare]]  
-</details>
-<details>
-  <summary><b>[[Curses|Custom-Enchantments#Curses]]</b></summary>
+  </details>
+- <details>
+    <summary><b>[[Curses|Custom-Enchantments#Curses]]</b></summary>
 
    - [[Curse of Breaking|Custom-Enchantments#Curse-of-Breaking]]  
    - [[Curse of Clumsiness|Custom-Enchantments#Curse-of-Clumsiness]]  
    - [[Curse of Displacement|Custom-Enchantments#Curse-of-Displacement]]  
    - [[Curse of Double Edge|Custom-Enchantments#Curse-of-Double-Edge]]  
-</details>
-<details>
-  <summary><b>[[Modified Vanilla Enchantments|Custom-Enchantments#Modified-Vanilla-Enchantments]]</b></summary>
+  </details>
+- <details>
+    <summary><b>[[Modified Vanilla Enchantments|Custom-Enchantments#Modified-Vanilla-Enchantments]]</b></summary>
 
    - [[Power|Custom-Enchantments#Power]]  
    - [[Sharpness|Custom-Enchantments#Sharpness]]  
