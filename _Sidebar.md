@@ -1,9 +1,43 @@
-### **[[Installation|Installation]]**
-[[Fabric Loader|Installation#Fabric-Loader]]  
-[[Installing Mods|Installation#Mods]]  
-[[Adding RAM to Minecraft|Installation#Adding-RAM-to-Minecraft]]  
+### [[Installation|Installation]]
+- [[Fabric Loader|Installation#Fabric-Loader]]  
+- [[Installing Mods|Installation#Mods]]  
+- [[Adding RAM to Minecraft|Installation#Adding-RAM-to-Minecraft]]  
 
-### **[[Installation|Installation]]**
-[[Fabric Loader|Installation#Fabric-Loader]]  
-[[Installing Mods|Installation#Mods]]  
-[[Adding RAM to Minecraft|Installation#Adding-RAM-to-Minecraft]]  
+### [[Enchantments|Custom-Enchantments]]
+<details>
+  <summary><b>[[Enchantments|Custom-Enchantments#Enchantments]]</b></summary>
+
+   - [[Breeze Burst|Custom-Enchantments#Breeze-Burst]]  
+   - [[Crab's Touch|Custom-Enchantments#Crabs-Touch]]  
+   - [[Gluttony|Custom-Enchantments#Gluttony]]  
+   - [[Graviole|Custom-Enchantments#Graviole]]  
+   - [[Ice Aspect|Custom-Enchantments#Ice-Aspect]]  
+   - [[Kinetic Protection|Custom-Enchantments#Kinetic-Protection]]  
+   - [[Luminosity|Custom-Enchantments#Luminosity]]  
+   - [[Outreach|Custom-Enchantments#Outreach]]  
+   - [[Precision|Custom-Enchantments#Precision]]  
+   - [[Pyrolysis|Custom-Enchantments#Pyrolysis]]  
+   - [[Retrieval|Custom-Enchantments#Retrieval]]  
+   - [[Scorch Walker|Custom-Enchantments#Scorch-Walker]]  
+   - [[Skyguard|Custom-Enchantments#Skyguard]]  
+   - [[Stride|Custom-Enchantments#Stride]]  
+   - [[Swift Strike|Custom-Enchantments#Swift-Strike]]  
+   - [[Toxic|Custom-Enchantments#Toxic]]  
+   - [[Vitality|Custom-Enchantments#Vitality]]  
+   - [[Websnare|Custom-Enchantments#Websnare]]  
+</details>
+<details>
+  <summary><b>[[Curses|Custom-Enchantments#Curses]]</b></summary>
+
+   - [[Curse of Breaking|Custom-Enchantments#Curse-of-Breaking]]  
+   - [[Curse of Clumsiness|Custom-Enchantments#Curse-of-Clumsiness]]  
+   - [[Curse of Displacement|Custom-Enchantments#Curse-of-Displacement]]  
+   - [[Curse of Double Edge|Custom-Enchantments#Curse-of-Double-Edge]]  
+</details>
+<details>
+  <summary><b>[[Modified Vanilla Enchantments|Custom-Enchantments#Modified-Vanilla-Enchantments]]</b></summary>
+
+   - [[Power|Custom-Enchantments#Power]]  
+   - [[Sharpness|Custom-Enchantments#Sharpness]]  
+   - [[Silk Touch|Custom-Enchantments#Silk-Touch]]  
+</details>
