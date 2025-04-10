@@ -54,7 +54,7 @@ This server has custom enchantments which offer extra features to the game.
   - Sword
 - **Incompatible With:**
   - Fire Aspect
-  -  [[Web Snare|Custom-Enchantments#Websnare]]
+  -  [[Websnare|Custom-Enchantments#Websnare]]
 - **Tradable:** No
 - **Treasure Locations:**
   - Ancient City - Ice Box Loot Chest (Guaranteed)
