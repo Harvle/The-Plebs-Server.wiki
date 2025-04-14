@@ -121,7 +121,7 @@ This server has custom enchantments which offer extra features to the game.
 - **Tradable:** Yes
 - **Treasure Locations:** None
 ### Graviole
-> Puts mined blocks directly into your inventory instead of dropping them as items. Level 2 works with crabs touch's extended range and level 3 also collects xp.
+> Makes your elytra resist gravity which, increases flight duration but also prevents you from using gravity to accelerate yourself, causing slower flight speed.
 - **Max. Level:** 3
 - **Found in Enchantment Table:** No
 - **Supported Items:**
