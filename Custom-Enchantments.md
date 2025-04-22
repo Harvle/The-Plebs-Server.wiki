@@ -130,6 +130,16 @@ This server has custom enchantments which offer extra features to the game.
 - **Tradable:** No
 - **Treasure Locations:**
   - End City - Loot Chests
+### Holding
+> Increases the amount of time you can hold onto a Mob in a [[Mob Lasso|Mob-Lassos]].
+- **Max. Level:** 3
+- **Found in Enchantment Table:** No
+- **Supported Items:**
+  - Mob Lasso
+- **Incompatible With:** Nothing
+- **Tradable:** Yes
+- **Treasure Locations:**
+  - Random Loot
 ### Ice Aspect
 > Has 10% chance with level 1 and 20% chance with level 2 to freeze enemies for 3 seconds, making them immobile. Players are still able to move their camera and fight back while frozen.
 - **Max. Level:** 2
