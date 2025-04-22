@@ -4,6 +4,7 @@
 - [[Adding RAM to Minecraft|Installation#Adding-RAM-to-Minecraft]]  
 - [[Updating Fabric Loader Version|Installation#Updating-Fabric-Loader-Version]]  
 - [[Updating Mods|Installation#Updating-Mods]]  
+
 -----
 ### [[Enchantments|Custom-Enchantments]]
 <details>
@@ -19,6 +20,7 @@
    - [[Crab's Touch|Custom-Enchantments#Crabs-Touch]]  
    - [[Gluttony|Custom-Enchantments#Gluttony]]  
    - [[Graviole|Custom-Enchantments#Graviole]]  
+   - [[Holding|Custom-Enchantments#Holding]]  
    - [[Ice Aspect|Custom-Enchantments#Ice-Aspect]]  
    - [[Kinetic Protection|Custom-Enchantments#Kinetic-Protection]]  
    - [[Luminosity|Custom-Enchantments#Luminosity]]  
@@ -55,3 +57,14 @@
    - [[Sharpness|Custom-Enchantments#Sharpness]]  
    - [[Silk Touch|Custom-Enchantments#Silk-Touch]]  
 </details>
+
+-----
+### [[Mob Lassos|Mob Lassos]]
+- [[How to Use|Mob-Lassos#How-to-Use]]  
+- [[Lasso Types|Mob-Lassos#Lasso-Types]]
+  - [[Golden|Mob-Lassos#Golden]]
+  - [[Aqua|Mob-Lassos#Aqua]]
+  - [[Diamond|Mob-Lassos#Diamond]]
+  - [[Emerald|Mob-Lassos#Emerald]]
+  - [[Hostile|Mob-Lassos#Hostile]]
+- [[Holding Enchantment|Mob-Lassos#Holding-Enchantment]]
