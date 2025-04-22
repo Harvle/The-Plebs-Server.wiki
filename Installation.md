@@ -13,7 +13,7 @@ This page will guide you through the process of installing Fabric, which is the 
 
 ![image](https://github.com/user-attachments/assets/11e84e55-a892-4e1e-8c5c-b96c0e6b2dab)
 
-## Mods
+## Installing Mods
 1. Open your mods folder. This is usually located at `C:/Windows/Users/<your user>/AppData/Roaming/.Minecraft`. If it isn't, locate wherever you usually put mods.
 2. If there's already folders called `config` or `mods`, delete all the items inside of them, but not the folder itself.
 3. Download the Modpack from https://minecraft.harvle.co/the-plebs/modpack.zip.
@@ -58,3 +58,11 @@ Sometimes when we update the modpack, you will need to update your Fabric Loader
 ![image](https://github.com/user-attachments/assets/ce4ae275-6578-4545-8c1d-d864948655e3)
 
 11. Click Save, and you're done.
+
+## Updating Mods
+Whenever we update our modpack, it's best to completely remove all mods and re-download the whole pack. To do this:
+
+1. Open your mods folder for this server's installation. This is usually located at `C:/Windows/Users/<your user>/AppData/Roaming/.Minecraft`. If it isn't, locate wherever you put mods for our server.
+2. Locate the `mods` folder, go into it and delete every file inside of it.
+3. Download the Modpack from https://minecraft.harvle.co/the-plebs/modpack.zip.
+4. Unzip the download and place all of the files into the `mods` folder.
