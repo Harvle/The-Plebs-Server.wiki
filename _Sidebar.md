@@ -1,7 +1,8 @@
 ### [[Installation|Installation]]
-- [[Fabric Loader|Installation#Fabric-Loader]]  
+- [[Installing Fabric Loader|Installation#Installing-Fabric-Loader]]  
 - [[Installing Mods|Installation#Mods]]  
 - [[Adding RAM to Minecraft|Installation#Adding-RAM-to-Minecraft]]  
+- [[Updating Fabric Loader|Installation#Updating-Fabric-Loader]]  
 -----
 ### [[Enchantments|Custom-Enchantments]]
 <details>
