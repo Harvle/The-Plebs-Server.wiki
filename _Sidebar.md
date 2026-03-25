@@ -23,7 +23,6 @@
    - [[Holding|Custom-Enchantments#Holding]]  
    - [[Ice Aspect|Custom-Enchantments#Ice-Aspect]]  
    - [[Kinetic Protection|Custom-Enchantments#Kinetic-Protection]]  
-   - [[Luminosity|Custom-Enchantments#Luminosity]]  
    - [[Outreach|Custom-Enchantments#Outreach]]  
    - [[Precision|Custom-Enchantments#Precision]]  
    - [[Pyrolysis|Custom-Enchantments#Pyrolysis]]  
