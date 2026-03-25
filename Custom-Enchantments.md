@@ -163,16 +163,6 @@ This server has custom enchantments which offer extra features to the game.
 - **Tradable:** Yes
 - **Treasure Locations:**
   - Random Loot
-### Luminousity
-> Makes you emit a light level of 5 with level 1, 10 with level 2, and 15 with level 3.
-- **Max. Level:** 4
-- **Found in Enchantment Table:** Yes
-- **Supported Items:**
-  - Chestplate
-- **Incompatible With:** Nothing
-- **Tradable:** Yes
-- **Treasure Locations:**
-  - Random Loot
 ### Outreach
 > Increases your attack reach to 4 blocks with level 2.
 - **Max. Level:** 2
